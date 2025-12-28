@@ -3,11 +3,11 @@ import { Bus, MapPin, Calendar, CreditCard, Users, Check, Phone, Star, Wifi, Tv,
 
 // --- DATOS DE OFICINAS ---
 const OFFICE_DATA = [
-  { city: "Ciudad Guatemala", address: "Calzada Roosevelt 10-35 zona 11", phone: "2475-4968" },
-  { city: "Huehuetenango", address: "10 Calle 7-82 Zona 5 Colonia Ordoñez", phone: "7764-8357" },
-  { city: "Chiantla", address: "6 avenida chiantla y 8 calle 5-98 zona 1", phone: "7765-9296" },
-  { city: "Cuatro Caminos", address: "Aldea Xecanxavox Zona 0, San Cristóbal", phone: "7767-8365" },
-  { city: "Chimaltenango", address: "Km 52.2 Carretera Panamericana CA-1", phone: "5425-1079" },
+  { city: "Ciudad Guatemala", address: "zona 11", phone: "2424-0000" },
+  { city: "Huehuetenango", address: "Zona 5", phone: "7766-8867" },
+  { city: "Chiantla", address: " zona 1", phone: "7766-8888" },
+  { city: "Cuatro Caminos", address: "Zona 0", phone: "7777-6666" },
+  { city: "Chimaltenango", address: "Carretera Panamericana CA-1", phone: "2222-0000" },
 ];
 
 // Lista de Ciudades para los Selectores
@@ -28,7 +28,7 @@ const INITIAL_ADMIN_SCHEDULES = [
         id: 1,
         title: 'Huehue - Guatemala', 
         schedules: [
-            { day: 'Sábado', times: ['00:00 a.m.', '05:00 a.m.', '10:00 a.m.', '01:10 p.m.'] },
+            { day: 'Lunes a Sabado', times: ['00:00 a.m.', '05:00 a.m.', '10:00 a.m.', '01:10 p.m.'] },
             { day: 'Domingo', times: ['01:30 a.m.', '05:00 a.m.', '10:00 a.m.', '01:10 p.m.'] }
         ]
     },
@@ -36,7 +36,7 @@ const INITIAL_ADMIN_SCHEDULES = [
         id: 2,
         title: 'Guatemala - Huehue', 
         schedules: [
-            { day: 'Sábado y Domingo', times: ['05:00 a.m.', '10:00 a.m.', '13:30 p.m.', '19:00 p.m.'] }
+            { day: 'Lunes a Domingo', times: ['05:00 a.m.', '10:00 a.m.', '13:30 p.m.', '19:00 p.m.'] }
         ]
     },
 ];
